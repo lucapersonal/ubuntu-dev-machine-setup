@@ -47,6 +47,12 @@ then
   mkdir ~/.local/fastfetch
   sudo cp config.jsonc ~/.local/fastfetch/config.jsonc
 
+  # 3. Symlink for MacOS Development folder (OrbStack only)
+  if [ -d "/mnt/mac" ]; then
+    echo -e "\e[32mCreating symlink for MacOS Development folder...\e[0m"
+    ln -s /mnt/mac/Users/luca/Development ~/Development
+  fi
+
   # 4. Final message
   echo -e "\e[32mSetup complete! Please restart your terminal or log out and back in to start using Zsh with Oh My Zsh.\e[0m"
 else
