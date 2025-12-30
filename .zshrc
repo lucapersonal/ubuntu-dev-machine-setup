@@ -18,6 +18,7 @@ source $ZSH/oh-my-zsh.sh
 
 # Load additional plugins
 source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 
 # --- PURE PROMPT ---
 # Load ZSH pure theme (found in ~/.zsh/pure)
